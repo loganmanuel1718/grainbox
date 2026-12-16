@@ -1,0 +1,8 @@
+.env*
+.serena/
+dist/
+docs/
+playwright-report/
+test-results/
+PLAN.md
+README.md

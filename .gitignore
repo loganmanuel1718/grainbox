@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.serena/
+.DS_Store
+test-results/
+playwright-report/
+.vercel
+.env*
+!.env.example
